@@ -1,0 +1,23 @@
+{
+  "status": "adopted by the user on 2026-12-08",
+  "based_on": "KaleidaGraph 4.5J reference figures, evidence/stage2 (PNG export)",
+  "frame_px": [
+    298.6,
+    238.5
+  ],
+  "font_family": "Arial",
+  "font_size": 14,
+  "linewidth_pt": 1.44,
+  "markersize_pt": 8.1,
+  "colors": [
+    "#000000",
+    "#ff0705",
+    "#206bff",
+    "#008011",
+    "#f0660f",
+    "#9816d4"
+  ],
+  "linestyle": "-",
+  "axis_line_px": 1,
+  "major_tick_px": 6
+}

@@ -1,0 +1,41 @@
+{
+  "name": "matlab_default",
+  "description": "MATLAB R2014b+/R2024+ default axes aesthetic for publication and technical plots",
+  "aspect_ratio": [
+    4,
+    3
+  ],
+  "default_figure_px": [
+    560,
+    420
+  ],
+  "frame_px": [
+    434.0,
+    342.3
+  ],
+  "font_family": "Helvetica",
+  "font_family_fallback": "Arial",
+  "font_size": 11,
+  "title_font_size": 12,
+  "legend_font_size": 10,
+  "linewidth_pt": 1.5,
+  "markersize_pt": 6.0,
+  "colors": [
+    "#0072BD",
+    "#D95319",
+    "#EDB120",
+    "#7E2F8E",
+    "#77AC30",
+    "#4DBEEE",
+    "#A2142F"
+  ],
+  "linestyle": "-",
+  "axis_line_px": 1,
+  "major_tick_px": 5,
+  "box_on": true,
+  "grid_on": true,
+  "grid_color": "#D9D9D9",
+  "grid_alpha": 0.15,
+  "legend_frame": true,
+  "legend_position": "top_right"
+}

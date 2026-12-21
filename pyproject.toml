@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torigraph-skills"
+version = "0.1.0"
+description = "KaleidaGraph-style and MATLAB-style scientific plotting helpers for ToriGraph, with a matplotlib fallback, plus agent skills."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "HirokiSato" }]
+requires-python = ">=3.9"
+dependencies = ["matplotlib>=3.5", "numpy"]
+
+[project.optional-dependencies]
+pptx = ["python-pptx"]
+powerpoint = ["pywin32; sys_platform == 'win32'"]
+test = ["pytest"]
+
+[project.scripts]
+torigraph-kaleida = "torigraph_skills.kaleida:cli"
+torigraph-matlab = "torigraph_skills.matlab:cli"
+
+[project.urls]
+Homepage = "https://github.com/sahitoro/Torigraph-skills"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+torigraph_skills = ["presets/*.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

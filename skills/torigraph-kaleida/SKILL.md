@@ -10,7 +10,7 @@ Produce KaleidaGraph 4.5J-matched scientific figures via headless **ToriGraph** 
 ## Setup
 
 ```bash
-pip install "torigraph-skills[pptx]"      # matplotlib fallback + static PPTX embedding
+pip install "torigraph-skills[pptx] @ git+https://github.com/sahitoro/Torigraph-skills.git"   # matplotlib fallback + static PPTX embedding
 ```
 
 ToriGraph itself (the headless plotting app with native editable PowerPoint OLE export) is **not** bundled. To use it, point the library at your installation with one of:

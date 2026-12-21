@@ -18,7 +18,7 @@ the same API falls back to matplotlib (PNG/SVG, and a static-image `.pptx` if `p
 ## Install
 
 ```bash
-pip install "git+https://github.com/sahitoro/Torigraph-skills.git#egg=torigraph-skills[pptx]"
+pip install "torigraph-skills[pptx] @ git+https://github.com/sahitoro/Torigraph-skills.git"
 ```
 
 ### Use as agent skills

@@ -56,7 +56,7 @@ ToriGraph (headless plotting app with an editable PowerPoint OLE server) is **no
 Point the library to an installation with `TORIGRAPH_HOME` (folder containing `app\ToriGraph.exe`),
 or `TORIGRAPH_EXE` / `TORIGRAPH_SDK`. On Windows the OLE registration (`ToriGraph.Graph.1`) is also detected automatically.
 PowerPoint OLE size normalization (`finalize_pptx=True`) additionally requires desktop PowerPoint and `pywin32`
-(`pip install "torigraph-skills[powerpoint]"`).
+(`pip install pywin32`).
 
 ## Development
 
